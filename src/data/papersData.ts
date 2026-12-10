@@ -9,7 +9,7 @@ export const PAPERS: Paper[] = [
     dateLabel: '8 December 2026',
     area: 'Noncommutative Algebra',
     tags: ['free skew fields', 'relative divisors', 'atomic localizations', 'holonomy blocks', 'noncommutative marked surfaces'],
-    highlight: 'Classifies arbitrary proper holonomy blocks as matrix atoms and computes exact ordinary triangulation-chart intersections for unpunctured bordered surfaces, with optimal two-chart determination when internal arcs exist outside the once-marked Möbius strip.',
+    highlight: 'Developed a general method for intersecting noncommutative algebras and answered conjectures of Berenstein–Retakh, showing that just two triangulations recover the algebra of curves on an unpunctured bordered surface, with one exceptional case.',
     pdfFile: 'papers/relative-divisors.pdf',
     previewFile: 'previews/relative-divisors.jpg',
     abstract:
