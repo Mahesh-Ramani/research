@@ -104,36 +104,6 @@ export const PAPERS: Paper[] = [
     abstract:
       'For the neighborhood seed associated with the four-vertex path $P_4$, the diamond operations do not recover all Boolean-lattice pseudo-roots. The corresponding question for unrestricted rational operations in the free skew field is subtler: the seed map has an invertible linearization and therefore a unique formal inverse near every generic scalar point. We prove that this formal inverse is not free rational. A symmetric one-parameter curve of $2 \\times 2$ matrix outputs has a formal inverse whose coefficient field contains an element of degree three over $\\mathbb{Q}(t)$. An exact elimination in a quadratic Pauli algebra produces the irreducible cubic. Its conjugate inverse branches are unramified, forcing the generic matrix degree of the seed map to be at least three in every size $n \\ge 2$. This contradicts the degree-one consequence of any free rational inverse. The same matrix-degree argument, without specializing a hypothetical inverse, extends the obstruction to every graph containing an induced $P_4$.',
   },
-  {
-    id: 'toroidal-3d-queen-spectrum',
-    title: 'The Adjacency Spectrum of the Toroidal Three-Dimensional Queen Graph',
-    authors: ['Mahesh Ramani'],
-    year: 2026,
-    dateLabel: '17 August 2026',
-    area: '3D Queen Graphs',
-    tags: ['spectral graph theory', 'Cayley graphs', 'finite Fourier analysis', 'queen graphs'],
-    highlight: 'Pioneered the spectral study of 3D queen graphs by giving a complete formula for the toroidal graph’s eigenvalues and their multiplicities.',
-    arxivId: '2604.03842',
-    pdfFile: 'papers/toroidal-3d-queen-spectrum.pdf',
-    previewFile: 'previews/toroidal-3d-queen-spectrum.jpg',
-    abstract:
-      'Let $G_n$ be the toroidal three-dimensional queen graph on $(\\mathbb{Z}_n)^3$, where $n$ is odd and $3 \\nmid n$. Fourier characters diagonalize its adjacency matrix. For $a \\in (\\mathbb{Z}_n)^3$, let $\\mu(a)$ be the number of queen directions orthogonal to $a$ modulo $n$. The corresponding eigenvalue is $$\\lambda(a)=n\\mu(a)-13.$$ The possible orthogonality counts are exactly $$\\mu(a)\\in\\{0,1,2,3,4,13\\}.$$ Writing $M_j(n)=|\\{a:\\mu(a)=j\\}|$, their multiplicities are $$M_{13}(n)=1,\\quad M_4(n)=9(n-1),\\quad M_3(n)=4(n-1),$$ $$M_2(n)=12(n-1),\\quad M_1(n)=13n^2-72n+59,\\quad M_0(n)=n^3-13n^2+47n-35.$$ The proof classifies the frequency points lying on at least two of the thirteen orthogonality hyperplanes and then uses two global counting identities.',
-  },
-  {
-    id: '3d-queen-domination',
-    title: 'Core Coverage and Exact Computation for Three-Dimensional Queen Domination',
-    authors: ['Mahesh Ramani'],
-    year: 2026,
-    dateLabel: '17 August 2026',
-    area: '3D Queen Graphs',
-    tags: ['domination', 'queen graphs', 'integer linear programming', 'symmetry'],
-    highlight: 'Pushed 3D queen domination from a largely unexplored problem into a concrete theory, proving quadratic growth and exactly solving boards through 6×6×6.',
-    arxivId: '2604.03793',
-    pdfFile: 'papers/3d-queen-domination.pdf',
-    previewFile: 'previews/3d-queen-domination.jpg',
-    abstract:
-      'Let $Q_n^3$ be the queen graph on the $n \\times n \\times n$ board. For the inner core $C=\\{1,\\ldots,n-2\\}^3$, we determine the number of vertices of $C$ dominated by a queen at a corner, on an edge, on a face, or in the interior. In particular, the best boundary placement has strictly smaller core coverage than a central interior placement. The calculation is compatible with a reduction under the order-48 octahedral symmetry group. The elementary projection, volume, and layer bounds give $$\\max\\left\\{\\gamma(Q_n^2),\\left\\lceil\\frac{n^3}{13n-12}\\right\\rceil\\right\\}\\le\\gamma(Q_n^3)\\le n\\gamma(Q_n^2)\\le\\frac{69}{133}n^2+O(n),$$ and hence $\\gamma(Q_n^3)=\\Theta(n^2)$. An integer linear programming computation, with symmetry reduction and independent solution checks, gives $$\\gamma(Q_n^3)=1,1,1,4,6,8\\quad(n=1,\\ldots,6).$$ For $n=7$, the certified bounds are $10\\le\\gamma(Q_7^3)\\le12$.',
-  },
 ];
 
-export const AREAS = ['All', 'Hypergraphs', 'Algebra & Boolean Lattices', 'Noncommutative Algebra', '3D Queen Graphs'] as const;
+export const AREAS = ['All', 'Hypergraphs', 'Algebra & Boolean Lattices', 'Noncommutative Algebra'] as const;
